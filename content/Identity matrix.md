@@ -25,4 +25,12 @@ I_{4} = \begin{bmatrix}
 0 & 0 & 0 & 1 \\
 \end{bmatrix}
 $$
-- You can also write this as $(a_{ij})_{n,n}$ where $a_{ij} = 1$ if $i = j$ and $a_{ij} = 0$ if $i \neq j$
+- Equivalently, $I_n=(a_{ij})$, where
+
+$$
+a_{ij}=
+\begin{cases}
+1, & i=j,\\
+0, & i\neq j.
+\end{cases}
+$$

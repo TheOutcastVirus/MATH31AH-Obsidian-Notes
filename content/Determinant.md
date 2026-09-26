@@ -11,6 +11,8 @@ Links:
 tags:
   - MATH31AH
 ---
+> [!definition] Definition
+>
 > Definition: Determinant
 > 
 $$
@@ -22,6 +24,8 @@ $$
 - The geometric interpretation is this is the area of the parallelogram formed by the two vectors
 	- This expands to higher dimensions as well
 	- For the determinant of a 3 by 3 [[Matrices|matrix]], it would be the volume of the parallel piped in 3 dimensions
+> [!definition] Definition
+>
 > Definition: Determinant of a 3 by 3 matrix
 > 
 $$
@@ -54,12 +58,16 @@ $$
 	- The associated linear system has no solution or infinitely many solutions
 	- The linear transformation collapses the space to a lower dimension
 	- The matrix is rank-deficient
+> [!theorem] Theorem
+>
 > Property: 
 > 
 $$
 \det A  = \det A^{T}
 $$
 
+> [!theorem] Theorem
+>
 > Property:
 > $$
 \det (XY)=\det X\det Y

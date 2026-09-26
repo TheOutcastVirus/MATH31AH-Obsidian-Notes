@@ -8,59 +8,120 @@ Links:
 tags:
   - MATH31AH
 ---
-- Suppose we have equations:
-	- $2x+y+3z=1$
-	- $x-y=1$
-	- $2x-z = 1$
-- When you have a system where every equation is equal to zero on the right, it is called a *homogeneous system*
-	- When you have non-zero values of constants on the side, it is called an *inhomogeneous system*
-	- If you inhomogeneous system has a solution, it has as many solutions as its corresponding homogenous system
-		- This relates to [[Null Spaces]], since every solution of the kernel will be equal to zero
-	- $\lambda(w_{1},w_{2},w_{3}) + (v_{1},v_{2},v_{3})$ where $\lambda$ is a real numbers, and w is the homogenous solutions solves the inhomogeneous
-- We can represent the problem as $\begin{bmatrix}\end{bmatrix}$
-> Example: Solving a system of linear equations
-> $2x+y+3z=1$
-> $x-y=1$
-> $2x-z = 1$
-> We can write this as a matrix as $\begin{bmatrix}2 & 1 & 3 \\ 1 & -1 & 0 \\  2 & 0 & 1\end{bmatrix}\begin{bmatrix}x \\ y \\ z\end{bmatrix} = \begin{bmatrix}1 \\ 1 \\ 1\end{bmatrix}$. Eventually, we want to get to $\begin{bmatrix}1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 1\end{bmatrix}\begin{bmatrix}x \\ y \\ z\end{bmatrix} = \begin{bmatrix}- \\ - \\ -\end{bmatrix}$.
-> Alternatively, we can write this as an augmented matrix: $\begin{bmatrix}2 & 1 & 3 & | & 1 \\ 1 & -1 & 0 & | & 1 \\ 2 & 0 & 1 & | & 1\end{bmatrix}$
-> We want to perform row operations on this to get to our desired state. We can interchange rows, multiply rows by non-zero scalars, and subtract and add rows from others. We can show that these operations are also [[Linear transformations|linear isomorphisms]].
-> We can set row 2 to row 1 plus row 2, and row one as row 1 minus row 3.
-> $\begin{bmatrix}0 & 1 & 2 & 0 \\ 3 & 0 & 3 & 2 \\ 2 & 0 & 1 & 1\end{bmatrix}$
-> We can set row 2 as row 2 minus 3/2 times row 3
-> $\begin{bmatrix}0 & 1 & 2 & 0 \\ 0 & 0 & \frac{3}{2}  & \frac{1}{2}  \\ 2 & 0 & 1 & 1\end{bmatrix}$
-> We can write row 3 as row 3 minus 2/3 row 2
-> $\begin{bmatrix}0  & 1 & 2 & 0 \\ 0 & 0 & \frac{3}{2}  & \frac{1}{2} \\ 2 & 0 & 0 & \frac{2}{3}\end{bmatrix}$
-> We can write row 1 and row 1 minus 4/3 times row 2
-> $\begin{bmatrix}0 & 1 & 0 & -\frac{2}{3} \\ 0 & 0 & \frac{3}{2}  &  \frac{1}{2} \\ 2 & 0 & 0 & \frac{2}{3}\end{bmatrix}$
-> Finally, we can scale to get 1s
-> $\begin{bmatrix}0 & 1 & 0 & -\frac{2}{3} \\ 0 & 0 & 1 & \frac{1}{3} \\ 1 & 0 & 0 & \frac{1}{3}\end{bmatrix}$
-> Interchange the rows to get 
-> $\begin{bmatrix}1 & 0 & 0 & \frac{1}{3} \\ 0 & 1 & 0 & -\frac{2}{3} \\ 0 & 0 & 1 & \frac{1}{3}\end{bmatrix}$
-> And we get our solution here.
+> [!definition] Homogeneous and inhomogeneous systems
+> A system is **homogeneous** when every equation has zero on the right-hand
+> side; otherwise it is **inhomogeneous**. The solutions of the associated
+> homogeneous system form a [[Null Spaces|null space]]. If $v$ is one solution
+> of an inhomogeneous system, then every solution has the form $v+w$, where
+> $w$ solves the associated homogeneous system.
 
->Example: Unsolvable system 
->$x_{1}+x_{2} = a_{1}$
->$x_{2}+x_{3} = a_{2}$
->$x_{3}+x_{4}=a_{3}$
->$x_{4}+x_{1}=a_{4}$
->We can write this as $\begin{bmatrix}1 & 1 & 0 & 0 & a_{1} \\ 0 & 1 & 1 & 0 & a_{2} \\ 0 & 0 & 1 & 1 & a_{3} \\ 1 & 0 & 0 & 1 & a_{4}\end{bmatrix}$. 
->r'1 = r1 - r2
->r'2 = r2 - r3
->$\begin{bmatrix}1 & 0 & -1 & 0 & a_{1}-a_{2} \\ 0 & 1 & 0 & -1 & a_{2}-a_{3} \\ 0 & 0 & 1 & 1 & a_{3} \\ 1 & 0 & 0 & 1 & a_{4}\end{bmatrix}$
->r'1 = r1 - r3 
->r'4 = r4 -r1 
->$\begin{bmatrix}1 & 0 & 0 & 1 & a_{1}-a_{2}+a_{3} \\ 0 & 1 & 0 & -1 & a_{2}-a_{3} \\ 0 & 0 & 1 & 1 & a_{3} \\ 0 & 0 & 0 & 0 & a_{4}-a_{1}+a_{2}-a_{3}\end{bmatrix}$
->Since the last row has all zeros, we know that this system is not solvable, unless $a_{4}-a_{1}+a_{2}-a_{3}=0$, in which it might be. 
+> [!example] Solving a system by row reduction
+> Consider
+> $$
+> \begin{aligned}
+> 2x+y+3z &= 1, \\
+> x-y &= 1, \\
+> 2x-z &= 1.
+> \end{aligned}
+> $$
+> In matrix form this is
+> $$
+> \begin{bmatrix}
+> 2 & 1 & 3 \\
+> 1 & -1 & 0 \\
+> 2 & 0 & -1
+> \end{bmatrix}
+> \begin{bmatrix}x\\y\\z\end{bmatrix}
+> =
+> \begin{bmatrix}1\\1\\1\end{bmatrix}.
+> $$
+> Row reduction of the augmented matrix gives
+> $$
+> \left[
+> \begin{array}{ccc|c}
+> 2&1&3&1\\
+> 1&-1&0&1\\
+> 2&0&-1&1
+> \end{array}
+> \right]
+> \sim
+> \left[
+> \begin{array}{ccc|c}
+> 1&0&0&\frac{5}{9}\\
+> 0&1&0&-\frac{4}{9}\\
+> 0&0&1&\frac{1}{9}
+> \end{array}
+> \right].
+> $$
+> Therefore
+> $$
+> (x,y,z)=\left(\frac59,-\frac49,\frac19\right).
+> $$
 
-> Example: Row reduction as a matrix multiplication.
-> Suppose we have a matrix $\begin{bmatrix}2 & 0 & 2  \\ 5 & 1 & 0\end{bmatrix}$. 
-> Let r'2 = r2 - 5/2 r1. Our matrix becomes $\begin{bmatrix}2 & 0 & 2 \\ 0 & 1 & -5\end{bmatrix}$. Doing this row operations is the same as left multiplication by this matrix: $\begin{bmatrix}1 & 0 \\ -\frac{5}{2} & 1\end{bmatrix}$
-> We can see this as $\begin{bmatrix}1 & 0 \\ -\frac{5}{2} & 1\end{bmatrix} \begin{bmatrix}2 & 0 & 2 \\ 5 & 1 & 0\end{bmatrix} = \begin{bmatrix}2 & 0 & 2 \\ -\frac{5}{2}*2 + 5  & 0+1 & -5 + 0\end{bmatrix} = \begin{bmatrix}2 & 0 & 2 \\ 0 & 1 & -5\end{bmatrix}$.
+> [!example] A system with a compatibility condition
+> Consider
+> $$
+> \begin{aligned}
+> x_1+x_2 &= a_1, & x_2+x_3 &= a_2,\\
+> x_3+x_4 &= a_3, & x_4+x_1 &= a_4.
+> \end{aligned}
+> $$
+> Row reduction produces a final row
+> $$
+> \left[
+> \begin{array}{cccc|c}
+> 0&0&0&0&a_4-a_1+a_2-a_3
+> \end{array}
+> \right].
+> $$
+> Hence the system is solvable exactly when
+> $$
+> a_4-a_1+a_2-a_3=0.
+> $$
 
-> Example: Computing an [[Matrix inverses|inverse of a matrix ]]
-> $\begin{bmatrix}2 & 3 & 5 \\ 0 & 4 & 1 \\ 0  & 0 & 7\end{bmatrix} \to \begin{bmatrix}2 & 3 & 5 & | & 1 & 0 & 0 \\ 0 & 4 & 1 & | & 0 & 1 & 0 \\ 0 & 0 & 7 & | & 0 & 0 & 1\end{bmatrix}$. 
-> We want to do row operations such that we get an identity matrix on our left, so we get out inverse on the right.
-> $\begin{bmatrix}2 & 3 & 0 & | & 1 & 0 & -1 \\ 0 & 4 & 0 & | & 0 & 1 & -1 \\ 0 & 0 & 1 & | & 0 & 0 & 1\end{bmatrix}$
-> $\begin{bmatrix}1 & 0 & 0 & | & \frac{1}{2} & -\frac{3}{8} & -\frac{1}{8} \\ 0 & 1 & 0 & | & 0 & \frac{1}{4} & -\frac{1}{4}  \\ 0 & 0 & 1 & | & 0 & 0 & 1\end{bmatrix}$
-> 
+> [!example] Row operations as matrix multiplication
+> For
+> $$
+> A=\begin{bmatrix}2&0&2\\5&1&0\end{bmatrix},
+> $$
+> the operation $R_2\leftarrow R_2-\frac52R_1$ is left multiplication by
+> an elementary matrix:
+> $$
+> \begin{bmatrix}1&0\\-\frac52&1\end{bmatrix}
+> \begin{bmatrix}2&0&2\\5&1&0\end{bmatrix}
+> =
+> \begin{bmatrix}2&0&2\\0&1&-5\end{bmatrix}.
+> $$
+
+> [!example] Computing a matrix inverse
+> To compute the inverse of
+> $$
+> A=\begin{bmatrix}2&3&5\\0&4&1\\0&0&7\end{bmatrix},
+> $$
+> row-reduce the augmented matrix $[A\mid I]$ until its left side is $I$:
+> $$
+> \left[
+> \begin{array}{ccc|ccc}
+> 2&3&5&1&0&0\\
+> 0&4&1&0&1&0\\
+> 0&0&7&0&0&1
+> \end{array}
+> \right]
+> \sim
+> \left[
+> \begin{array}{ccc|ccc}
+> 1&0&0&\frac12&-\frac38&-\frac{17}{56}\\
+> 0&1&0&0&\frac14&-\frac1{28}\\
+> 0&0&1&0&0&\frac17
+> \end{array}
+> \right].
+> $$
+> Thus
+> $$
+> A^{-1}=
+> \begin{bmatrix}
+> \frac12&-\frac38&-\frac{17}{56}\\
+> 0&\frac14&-\frac1{28}\\
+> 0&0&\frac17
+> \end{bmatrix}.
+> $$

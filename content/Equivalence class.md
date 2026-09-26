@@ -8,6 +8,8 @@ Links:
 tags:
   - MATH31AH
 ---
+> [!example] Example
+>
 > Example: In $\mathbb{N}$, $aRb$ if and only if $a\equiv bmod3$meaning that $a,b$ have the same remainder when dived by 3. (you can write this as $\frac{a-b}{3}$)
 > 1. This relation is reflexive because for any $m \in \mathbb{N}$, $mRm$ since $\frac{m-m}{3}=0$
 > 2. This relation is symmetric because for any $m,n \in \mathbb{N}$ with $mRn$ is the same as $\frac{m-n}{3}$ is the same as $\frac{n-m}{3}$ which is $nRm$
@@ -17,5 +19,7 @@ tags:
 >$[2]:=\{ m \in \mathbb{N}:mR2 \} \to 3k+2, k \in \mathbb{N}$
 >$[3]:=\{ m \in \mathbb{N}:mR3 \} \to 3k, k \in \mathbb{N}$
 
+> [!definition] Definition
+>
 > Definition: Let $A$ be a non-empty set equipped with an equivalence relation $R$. The equivalence classes of an element $a \in A$ is defined by $[a]$ and defined as: $[a]:=\{ b \in A: bRa \}$
 - The reason we use equivalence relations is because you can divide the behaviors of elements in a set  

@@ -9,10 +9,16 @@ Links:
 tags:
   - MATH31AH
 ---
+> [!definition] Definition
+>
 > **Definition: Countable set.**: A countable set $A$ is a set that is [[Injective, surjective, bijective functions#Bijective functions|bijective]] to $N$. 
+> [!definition] Definition
+>
 > **Definition: Infinite set**: [[Infinite sets]] that are not countable are called uncountable sets. 
 - Note that we do NOT consider finite sets to be countable. 
 ## Cardinality
+> [!definition] Definition
+>
 > Definition: Cardinality.  $A$ is a set. The cardinality of $A$ is the number of elements contained in $A$. For example, if $A = \{ 1,2,3,a,b,\delta \}$, $|A|=6$
 - The cardinality of $\mathbb{N}$, $|\mathbb{N}|=\aleph_{0}$
 	- $|\mathbb{R}|=\aleph_{1}=2^{\aleph_{0}}$
@@ -21,6 +27,8 @@ tags:
 	- If $|A|\leq|B|$, then there exists an [[Injective, surjective, bijective functions#Injective functions|injection]] $f: A \to B$
 	- if $|B| \leq |A|$, then there exists a [[Injective, surjective, bijective functions#Surjective functions|surjection]] $f: A\to B$
 ## Power sets
+> [!definition] Definition
+>
 > Definition: Power sets. Let $A$ be a non-empty set. The power set of $A$ denoted $\mathcal{P}(A)$ or $P(A)$ is the collection of all subsets of $A$. For example: Let $A = \{ 1,2 \}$. Then, $\mathcal{P}(A)= \{ \emptyset, \{ 1 \}, \{ 2 \}, \{ 1,2 \} \}$.
 > $|A|=2$, $|\mathcal{P}(A)|=4=2^2$.
 - For any finite set $A$ with $n$ elements $|\mathcal{P}(A)|=2^n$

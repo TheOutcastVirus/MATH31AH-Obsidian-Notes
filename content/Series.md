@@ -12,6 +12,8 @@ tags:
 $$
 s_{N} = \sum_{n=1}^N a_{n}
 $$
+> [!definition] Definition
+>
 > **Definition 0.4.8 (Convergent series).** If the sequence of partial sums of a series has a limit $S$, we say that the series converges, and its limit is
 > 
 $$

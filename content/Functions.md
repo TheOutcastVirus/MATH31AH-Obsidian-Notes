@@ -15,9 +15,15 @@ tags:
 - It must possible to evaluate the function on every element of the domain, and every output must be in the codomain
 	- However, it is not needed for every element in the codomain to be a value of the function
 	- The set of element actually reached by the function is called the *image*
+> [!definition] Definition
+>
 > **Definition: Image.** The set of all values of $f$ is called its *image*: $y$ is an element of the image of a function $f:X \to Y$ if there exists an $x \in X$ such that $f(x)=y$
+> [!example] Example
+>
 > Example: The codomain of the squaring function $f: \mathbb{R} \to \mathbb{R}$ given by $f(x)=x^{2}$ is $\mathbb{R}$, while the image is the nonnegative real numbers.
 > Always, the image will be the subset of the codomain.
+> [!definition] Definition
+>
 > **Definition: Preimage.** The preimage of some function $f:X \to Y$, denoted as $f^{-1}$, gives the set of the values that map to some set. 
 > Formally, the preimage of some set $B \subset Y$, is $f^{-1}(B) := \{ x \in X: f(x) \in B \}$
 - A function can also be described as a [[relation]] in $A \times B$ where each element of $A$ is related to a unique element of $B$. This can be described as $(a,f(a))$

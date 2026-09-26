@@ -8,8 +8,12 @@ Links:
 tags:
   - MATH31AH
 ---
+> [!theorem] Theorem
+>
 > **Proposition: Triangle inequality.** Let $v,w \in \mathbb{R}^n$
 > Then, $\lVert v+w \rVert \leq \lVert v \rVert + \lVert w \rVert$
+> [!proof] Proof
+>
 > Proof:
 > $\lVert v+w \rVert^{2} - \langle v+w,v+w \rangle$
 > $=\langle v,v+w \rangle + \langle w, v+w \rangle$

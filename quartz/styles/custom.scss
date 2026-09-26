@@ -1,3 +1,97 @@
 @use "./base.scss";
 
-// put your custom CSS here!
+// Mathematical notes -------------------------------------------------------
+// Keep display mathematics readable on narrow screens and give important
+// equations a quiet visual boundary without making every formula feel boxed.
+article {
+  .math-display,
+  mjx-container[display="true"] {
+    box-sizing: border-box;
+    width: 100%;
+    margin: 1.35rem 0;
+    padding: 0.85rem 1rem;
+    overflow-x: auto;
+    overflow-y: hidden;
+    border: 1px solid color-mix(in srgb, var(--lightgray) 72%, transparent);
+    border-radius: 0.55rem;
+    background: color-mix(in srgb, var(--highlight) 45%, transparent);
+    scrollbar-width: thin;
+  }
+
+  // A callout already provides its own container.
+  .callout .math-display,
+  .callout mjx-container[display="true"] {
+    margin: 0.9rem 0;
+    padding: 0.6rem 0;
+    border: 0;
+    background: transparent;
+  }
+
+  .katex-display > .katex {
+    max-width: max-content;
+    margin-inline: auto;
+    text-align: initial;
+  }
+
+  // Inline matrices can be taller than the surrounding text. This keeps
+  // them aligned without increasing the line height of ordinary prose.
+  .katex:not(.katex-display .katex) {
+    vertical-align: -0.08em;
+  }
+}
+
+// Semantic mathematical blocks -------------------------------------------
+.callout {
+  margin: 1.25rem 0;
+  border-left-width: 4px;
+  border-radius: 0.65rem;
+
+  &[data-callout="definition"] {
+    --color: #2f7d6d;
+    --border: #2f7d6d55;
+    --bg: #2f7d6d0d;
+    --callout-icon: var(--callout-icon-note);
+  }
+
+  &[data-callout="theorem"] {
+    --color: #4361a8;
+    --border: #4361a855;
+    --bg: #4361a80d;
+    --callout-icon: var(--callout-icon-abstract);
+  }
+
+  &[data-callout="proof"] {
+    --color: #6f657c;
+    --border: #6f657c44;
+    --bg: #6f657c0a;
+    --callout-icon: var(--callout-icon-success);
+  }
+
+  &[data-callout="remark"] {
+    --color: #9a6a28;
+    --border: #9a6a2844;
+    --bg: #9a6a280a;
+    --callout-icon: var(--callout-icon-info);
+  }
+
+  .callout-title {
+    padding-bottom: 0.65rem;
+    font-family: var(--headerFont);
+    letter-spacing: 0.01em;
+  }
+
+  .callout-content > :last-child {
+    margin-bottom: 1rem;
+  }
+}
+
+@media (max-width: 600px) {
+  article {
+    .math-display,
+    mjx-container[display="true"] {
+      margin-inline: -0.35rem;
+      width: calc(100% + 0.7rem);
+      padding-inline: 0.7rem;
+    }
+  }
+}

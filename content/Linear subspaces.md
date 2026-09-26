@@ -50,6 +50,8 @@ tags:
 			- Think about a tangent plane to the sphere
 			- ![[image-18.webp|591x363]]
 > Note: $\mathbb{R}$ is NOT a subset of $\mathbb{R}^n$ or $\mathbb{R}^2$, because they contain tuples of different lengths. As a result, no real number is in the set of tuples, and no 2-tuple is in the set of 2 tuples, and so on so forth. 
+> [!definition] Definition
+>
 >**Definition: Subspaces.** A subspace of $\mathbb{R}^n$ is a subset of $S$ with the property:
 >1. if $\vec{x},\vec{y} \in S$, then $\vec{x}+\vec{y}\in S$
 >2. if $a \in R$ then $a \vec{x} \in S$

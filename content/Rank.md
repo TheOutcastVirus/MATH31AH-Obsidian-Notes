@@ -11,6 +11,8 @@ Links:
 tags:
   - MATH31AH
 ---
+> [!definition] Definition
+>
 > **Definition: Rank.** The rank of a [[Matrices|matrix]] is the maximum number of [[Linear independence|linearly independent]] rows or columns in the matrix.
 - Alternatively, it can be thought of as the dimension of the [[linear span]] of the vectors in a matrix
 - For a matrix to be *full rank*, the rank will be equal to the smaller of its dimensions (either rows or columns)

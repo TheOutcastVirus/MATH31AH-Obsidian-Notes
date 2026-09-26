@@ -1,9 +1,4 @@
-## Introduction
-Hey there, I'm Vikram Kommera. I have been taking notes using [Obsidian](https://obsidian.md/) so far this quarter. I have typed my notes in LaTeX using the [LaTeX Suite](https://github.com/artisticat1/obsidian-latex-suite) plugin for Obsidian, which allows me to use shortcuts while typing to keep up during lecture. 
-
-I have taken notes on most proofs and examples during lecture. There may be typos and conceptual mistakes, but I have tried my best to keep this accurate. I hope you can find this useful to study for our final. 
-
-## Lecture Summaries
+# Lecture Summaries
 > This only roughly maps to the lectures we had in class. I took this from out canvas page and linked different notes as a I found them. There are more notes that linked here. See the sidebar for all notes. 
 - **Lecture 1:** Introduction. [[Injective, surjective, bijective functions|Injective, surjective, bijective]] [[functions]]. Read sections 0.4 and 0.6.
 - **Lecture 2:** More on bijective functions. [[Countable & uncountable sets|Countable and uncountable sets]].

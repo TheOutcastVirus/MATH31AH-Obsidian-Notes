@@ -9,6 +9,8 @@ tags:
   - MATH31AH
 ---
 - $\cap$ :   "[[Intersection]]", $A \cap B$ is the set of elements of both $A$ and $B$
+> [!proof] Proof
+>
 > Proof: prove $E_{5} \cap E_{3}=E_{15}$ (where $E_{n}$ is the set of natural numbers divisible by $n$)
 >If $E_{5} \cap E_{3} = E_{15}$, then two conditions must be true
 > 1. $E_{5} \cap E_{3} = E_{15}$

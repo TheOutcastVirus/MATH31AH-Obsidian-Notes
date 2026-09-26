@@ -9,6 +9,8 @@ tags:
 ---
 - All of calculus, and a lesser extent of linear algebra is about real numbers. 
 - We write real numbers in base 10, but this is a bit unnatural
+> [!definition] Definition
+>
 > Definition: the set of real numbers is the set of infinite decimals, preceded by a plus or minus sign
 - A number ending in all 9's is equal to a number ending in all 0's 
 	- ex. $0.34999\dots=0.35000\dots$

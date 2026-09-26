@@ -9,12 +9,16 @@ tags:
   - MATH31AH
 ---
 -  Composition is the chaining of [[functions]] 
+> [!definition] Definition
+>
 > **Definition: Composition.**: If $f:C\to D$ and $g: A \to B$ are two mapping with $B \subset C$, then the *composition* $(f \circ g): A \to D$ is the mapping given by
 >
 $$
 (f \circ g)(x) = f(g(x))
 $$
 - The codomain of the first function $g$, has to be within the domain of the second function $f$
+> [!theorem] Theorem
+>
 > Proposition: Composition is associative. 
 $$
 (f \circ g)\circ h = f \circ ( g \circ h)

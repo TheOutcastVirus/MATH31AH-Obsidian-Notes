@@ -8,11 +8,15 @@ Links:
 tags:
   - MATH31AH
 ---
+> [!definition] Definition
+>
 > Definition: Echelon form. A [[Matrices|matrix]] is in echelon form if:
 > - in every row the first non-zero element is 1, called a pivotal 1
 > - the pivotal 1 of a lower row is always to the right of the pivot of a higher row
 > - every column that contains a pivotal 1 has all other entries as zero
 > - any rows consisting entirely of zeros must be at the bottom
+> [!example] Example
+>
 > Example of a matrix in echelon form looks like this. The elements with an asterisk are called pivots.
 > 
 $$
@@ -23,6 +27,8 @@ $$
 \end{bmatrix}
 $$
 
+> [!example] Example
+>
 > Example:
 > Start with the following matrix $\begin{bmatrix}1 & 0 & 0  & 2\\ 0 & 0 & 1 & -1 \\ 0 & 1 & 0 & 1\end{bmatrix}$.
 > $R_{2}' = R_{3}$

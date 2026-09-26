@@ -11,6 +11,8 @@ tags:
 - Linear transformations are also known as *linear maps*
 - When we are working with vector spaces, linear maps are a fundamental tool to study them
 	- Many natural operations such as rotation, scaling, etc. are linear maps
+> [!definition] Definition
+>
 > **Definition: Linear map**. A map $T : \mathbb{R}^n \to \mathbb{R}^m$ is called a linear map (or a linear transformation) if:
 > $T(\alpha \vec{v} + \beta \vec{w}) = \alpha T(\vec{v}) + \beta T (\vec{w})$
 > $T(\vec{v}+\vec{w}) = T(\vec{v})+T(\vec{w})$
@@ -40,9 +42,13 @@ tags:
 	- This is called a projection map
 - These are the only non-degenerate maps for when the dimensions do not match
 	- A degenerate transformation is one that loses information when scaling down in dimension
+> [!remark] Remark
+>
 > Remark: $T:\mathbb{R}^n \to \mathbb{R}^n$. We have sets of basis vectors $\{ \vec{b}_{1},\dots,\vec{b}_{n} \}$ and the image $\{ \vec{r}_{1},\dots \vec{r}_{n} \}$. We have some map $\vec{b}_{i} \mapsto \vec{r}_{i}$. This is defined for basis vectors only. We want to *extend the map linearly* to all of $\mathbb{R}^n$. 
 > Pick some vector $\vec{v} \in \mathbb{R}^n$, $\vec{v} = \alpha_{1} \vec{b}_{1}+\dots+ \alpha_{n}\vec{b}_{n} \implies T(\vec{v}) = \alpha_{1}T(\vec{b}_{1})+\dots+\alpha_{n}T(\vec{b}_{n})$ . Since we know the transform for just the basis vectors, but since the transform holds the properties to be transform, we can plug in any $\vec{v}$ (which is just composed of basis vectors) into the transform and know the result. 
 
+> [!remark] Remark
+>
 > Remark: For any linear $T: \mathbb{R}^n \to \mathbb{R}^m$, the image of $T$ on a basis determines $T$. That is, if $B = \{ \vec{b}_{1}, \dots,\vec{b}_{n} \}$ is a basis and $T(B):= \{  T(\vec{b}_{i}): 1 \leq i \leq n \}$ it is known that $T$ is determined.
 - Scaling: say we have $T: \mathbb{R}^2 \to \mathbb{R}^2$. Our $\{ \vec{e}_{1}, \vec{e}_{2} \}$, $T : \vec{e}_{1} \mapsto 2\vec{e}_{1}, \vec{e}_{2} \mapsto \vec{e}_{2}$
 	- This would scale any set by double only on the x-axis
@@ -71,6 +77,8 @@ tags:
 		- $S \cdot T: \mathbb{R}^n \to \mathbb{R}^l$ is also linear 
 	- We can compose linear maps by multiplying them 
 		- $\begin{bmatrix} S \circ T\end{bmatrix} = [S] [T]$
+> [!proof] Proof
+>
 >Proof: Prove the above. 
 > $=S \circ T (\alpha \vec{u} + \beta \vec{v})$
 > $=S(\alpha T(\vec{u})+\beta T(\vec{v}))$
@@ -89,10 +97,14 @@ tags:
 > As such, we know that $[S][T]$ is a composition.
 ## Associated matrices
 - Associated matrices are the matrices that when you multiply another vector, they transform them according to the transformation.
+> [!example] Example
+>
 > Example: Finding the matrix for the scaling linear transformation
 > We have the map $T: \mathbb{R}^2 \to \mathbb{R}^2, \{ \vec{e}_{1},\vec{e}_{2} \}$. We defined $T: \vec{e}_{1} \mapsto 2\vec{e}_{1}, \vec{e}_{2} \mapsto \vec{e}_{2}$
 > We know that $T(\begin{bmatrix}x \\ y\end{bmatrix}) = x T(\vec{e}_{1}) + yT(\vec{e}_{2}) = 2x\vec{e}_{1}+y\vec{e}_{2} = \begin{bmatrix}2x \\ y\end{bmatrix}$
 
+> [!example] Example
+>
 > Example: Rotation, we define as $\theta: \mathbb{R}^2 \to \mathbb{R}^2$
 > $e^{i\theta} = \cos \theta + i \sin \theta$. We can also write $z=x+iy=\begin{bmatrix}x \\ y\end{bmatrix}$
 > $e^{i\theta}z=e^{i\theta}(x+iy)= (\cos \theta + i \sin \theta)(x+iy)$
@@ -113,8 +125,12 @@ tags:
 		- Since we are changing the basis to $C_{m}$, the transform of $T(\vec{u})$ is the coordinate with respect to the new basis $C_{m}$
 	- To summarize: $T: \mathbb{R}^n \to \mathbb{R}^m$, where $\mathbb{R}^n$ has basis $B_{n}$, and $\mathbb{R}^m$ has basis $C_{m}$
 		- $T(\vec{u}) =  \begin{bmatrix}[T(\vec{v}_{1})]_{C_{m}} & [T(\vec{v}_{n})]_{C_{m}}\end{bmatrix} \begin{bmatrix}\vec{u}\end{bmatrix}_{B_{n}}$
+> [!definition] Definition
+>
 > **Definition: Linear isomorphism.** A linear map $T:\mathbb{R}^n \to \mathbb{R}^n$ is called [[Matrix inverses|invertible]] or a linear isomorphism if there exists another linear map $S: \mathbb{R}^n \to \mathbb{R}^n$ such that $S \circ T = T \circ S: Id : \mathbb{R}^n \to \mathbb{R}^n$
 > Corollary: Let $T:\mathbb{R}^n \to \mathbb{R}^n$ be a linear isomorphism. Then, $[T^{-1}] = [T]^{-1}$
+> [!remark] Remark
+>
 > Remark: $Id: \mathbb{R}^n \to \mathbb{R}^n, \vec{u} \mapsto \vec{u}$. This transform is the same as the identity matrix
 
 ### Midterm review
